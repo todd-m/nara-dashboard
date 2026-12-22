@@ -17,7 +17,7 @@ lint: ## Run eslint
 	npm run lint
 
 audit: ## Scan dependencies for known vulnerabilities
-	npm audit --omit=dev --audit-level=high
+	npm audit --audit-level=high
 
 ci: test lint audit ## Run tests, lint, and security audit
 
